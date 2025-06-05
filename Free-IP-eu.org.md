@@ -10,3 +10,6 @@ apple password box
 
 # cloudflare
 添加--> 连接域
+
+# free domain
+[dash.domain.digitalplat.org](https://dash.domain.digitalplat.org/panel/main?page=%2Fpanel%2Fmanager%2Fmhunburn.dpdns.org)
